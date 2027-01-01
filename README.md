@@ -1,6 +1,6 @@
 # SOC home lab
 
-I'm building a small lab at home to learn SOC analyst work. The plan is to attack my own Windows machine from Kali, detect it in Splunk and write it up as an incident report.
+I built this small lab at home to learn SOC analyst work. I attacked my own Windows machine from Kali and detected it in Splunk. I also analysed a phishing email and wrote an incident report on a training malware capture.
 
 ## Setup
 
