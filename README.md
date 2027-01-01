@@ -12,6 +12,28 @@ I'm building a small lab at home to learn SOC analyst work. The plan is to attac
 
 Logs go from the victim to Splunk on port 9997 over a VirtualBox host-only network.
 
+## Screenshots
+
+Dashboard:
+
+![Dashboard](08-dashboard.png)
+
+The brute force alert firing:
+
+![The brute force alert firing](06-alert-fired.png)
+
+Alert results: attacker address, target and failure count:
+
+![Alert results: attacker address, target and failure count](07-alert-results.png)
+
+Phishing email headers:
+
+![Phishing email headers](09-phishing-headers.png)
+
+Beaconing traffic in Wireshark:
+
+![Beaconing traffic in Wireshark](12-infected-host.png)
+
 ## Progress log
 
 1. Created the Windows victim VM in VirtualBox from Microsoft's evaluation ISO.
